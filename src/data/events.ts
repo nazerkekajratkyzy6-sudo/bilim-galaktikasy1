@@ -107,10 +107,12 @@ export const EVENTS: WeekEvent[] = [
   {
     id: "variables", n: 12, title: "Айнымалы. Айнымалысы бар өрнек", format: "open-lesson", day: "2026-12-04", time: "14:00",
     place: "№17 кабинет", audience: "6 «А» сыныбы", teachers: ["toleukhanova"], cover: cover("variables"),
+    gallery: Array.from({ length: 15 }, (_, i) => `/images/gallery/variables/${String(i + 1).padStart(2, "0")}.webp`),
   },
   {
     id: "reciprocal", n: 13, title: "Өзара кері сандар", format: "open-lesson", day: "2026-12-04", time: "14:50",
     place: "№17 кабинет", audience: "5 «Ә» сыныбы", teachers: ["kaiyrbekova"], cover: cover("reciprocal"),
+    gallery: Array.from({ length: 18 }, (_, i) => `/images/gallery/reciprocal/${String(i + 1).padStart(2, "0")}.webp`),
   },
   {
     id: "ai-capabilities", n: 14, title: "Жасанды интеллект мүмкіндіктері", format: "master-class", day: "2026-12-04", time: "18:20",
