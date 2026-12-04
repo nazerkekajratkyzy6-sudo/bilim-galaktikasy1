@@ -52,9 +52,9 @@ export default function Home() {
         {WEEK.videoUrl && (
           <Reveal>
             <section>
-              <SectionTitle kicker="Бейне" title="Апталықтың бейнеролигі" />
+              <SectionTitle kicker="Бейне" title="Апталыққа шақыру" />
               <div className="glass rounded-[28px] p-2 overflow-hidden">
-                <video src={WEEK.videoUrl} controls preload="none" playsInline className="w-full rounded-[22px]" poster={WEEK.teamPhoto} />
+                <video src={WEEK.videoUrl} controls preload="metadata" playsInline className="w-full rounded-[22px]" poster="/video/poster.jpg" />
               </div>
             </section>
           </Reveal>

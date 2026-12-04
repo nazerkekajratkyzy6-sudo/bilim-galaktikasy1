@@ -49,10 +49,12 @@ export const EVENTS: WeekEvent[] = [
   {
     id: "progression", n: 3, title: "Арифметикалық және геометриялық прогрессия", format: "open-lesson", day: "2026-12-01", time: "12:20",
     place: "№22 кабинет", audience: "9 «А» сыныбы", teachers: ["kairatkyzy"], cover: cover("progression"),
+    gallery: Array.from({ length: 9 }, (_, i) => `/images/gallery/progression/${String(i + 1).padStart(2, "0")}.webp`),
   },
   {
     id: "mixed-numbers", n: 4, title: "Умножение смешанных чисел", format: "open-lesson", day: "2026-12-01", time: "14:50",
     place: "№21 кабинет", audience: "5 «Б» сыныбы", teachers: ["nagumanova"], cover: cover("mixed-numbers"),
+    gallery: Array.from({ length: 8 }, (_, i) => `/images/gallery/mixed-numbers/${String(i + 1).padStart(2, "0")}.webp`),
   },
   {
     id: "uzilis-0112", n: 5, title: "Қызықты үзілістер", format: "break", day: "2026-12-01", time: "10:25",
@@ -62,10 +64,12 @@ export const EVENTS: WeekEvent[] = [
       { label: "ІІ ауысым", teacher: "gazizova", slots: "second" },
     ],
     cover: cover("uzilis-0112"),
+    gallery: Array.from({ length: 7 }, (_, i) => `/images/gallery/uzilis-0112/${String(i + 1).padStart(2, "0")}.webp`),
   },
   {
     id: "number-systems", n: 6, title: "Бір санау жүйесінен екінші санау жүйесіне аудару", format: "open-lesson", day: "2026-12-02", time: "08:50",
     place: "№19 кабинет", audience: "8 «А» сыныбы", teachers: ["iklasov"], cover: cover("number-systems"),
+    gallery: Array.from({ length: 8 }, (_, i) => `/images/gallery/number-systems/${String(i + 1).padStart(2, "0")}.webp`),
   },
   {
     id: "izdenis", n: 7, title: "Ізденіс пен интеллект – жетістік кілті", format: "contest", day: "2026-12-02", time: "10:00",
@@ -83,10 +87,12 @@ export const EVENTS: WeekEvent[] = [
       { label: "ІІ ауысым", teacher: "toleukhanova", slots: "second" },
     ],
     cover: cover("uzilis-0212"),
+    gallery: Array.from({ length: 1 }, (_, i) => `/images/gallery/uzilis-0212/${String(i + 1).padStart(2, "0")}.webp`),
   },
   {
     id: "fractions", n: 10, title: "Жай бөлшектерді, аралас сандарды көбейту", format: "open-lesson", day: "2026-12-03", time: "08:00",
     place: "№17 кабинет", audience: "5 «А» сыныбы", teachers: ["gazizova"], cover: cover("fractions"),
+    gallery: Array.from({ length: 30 }, (_, i) => `/images/gallery/fractions/${String(i + 1).padStart(2, "0")}.webp`),
   },
   {
     id: "uzilis-0312", n: 11, title: "Қызықты үзілістер", format: "break", day: "2026-12-03", time: "10:25",
@@ -96,6 +102,7 @@ export const EVENTS: WeekEvent[] = [
       { label: "ІІ ауысым", teacher: "gazizova", slots: "second" },
     ],
     cover: cover("uzilis-0312"),
+    gallery: Array.from({ length: 5 }, (_, i) => `/images/gallery/uzilis-0312/${String(i + 1).padStart(2, "0")}.webp`),
   },
   {
     id: "variables", n: 12, title: "Айнымалы. Айнымалысы бар өрнек", format: "open-lesson", day: "2026-12-04", time: "14:00",

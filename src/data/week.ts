@@ -13,7 +13,7 @@ export const WEEK = {
   endsAt: "2026-12-04T23:59:59+05:00",
   // Put the video URL here when it is ready (e.g. "/video/opening.mp4" or a YouTube embed URL).
   // While it is null, the video section is not shown at all.
-  videoUrl: null as string | null,
+  videoUrl: "/video/invitation.mp4" as string | null,
   teamPhoto: "/images/hero/team.webp",
   teamPhotoSmall: "/images/hero/team-sm.webp",
   unionName: "Математика және информатика пәндер бірлестігі",
